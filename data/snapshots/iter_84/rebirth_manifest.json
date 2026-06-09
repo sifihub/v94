@@ -1,0 +1,22 @@
+{
+  "next_iteration": 85,
+  "new_repo_name": "v85",
+  "new_repo_url": "https://github.com/sifihub/v85",
+  "current_repo": "v84",
+  "snapshot_path": "data/snapshots/iter_84",
+  "memory_stats": {
+    "beliefs": 6,
+    "memories": 307,
+    "interactions": 261,
+    "lineage": 16,
+    "performance": 0,
+    "reflections": 0,
+    "working_memory": 6,
+    "selector_strategies": 0,
+    "source_assets": 6405,
+    "posted_sources": 44,
+    "engaged_sources": 1034
+  },
+  "ancestor_repo": "v84",
+  "private_repo": false
+}
